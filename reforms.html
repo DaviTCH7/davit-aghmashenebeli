@@ -5,34 +5,34 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>რეფორმები — დავით აღმაშენებელი</title>
 <meta name="description" content="დავით აღმაშენებლის ბრძოლა ფეოდალურ დაქსაქსულობასთან და სამხედრო რეფორმა ყივჩაღთა ჩამოსახლებით.">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="bg-noise"></div>
+
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="shared.css"><link rel="stylesheet" href="davitch7-credit.css"><link rel="icon" href="seal.svg"><link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin></head>
+<body class="reforms"><a class="skip" href="#main">შინაარსზე გადასვლა</a>
+
 
 <header class="site-header">
   <div class="nav-inner">
     <a href="index.html" class="brand">
       დავით აღმაშენებელი
     </a>
-    <nav class="nav-links" id="navLinks">
+    <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-label="მენიუს გახსნა" aria-expanded="false"><span></span></button><nav aria-label="მთავარი მენიუ" class="nav-links" id="navLinks">
       <a href="index.html">მთავარი</a>
       <a href="reforms.html">რეფორმები</a>
       <a href="education.html">განათლება</a>
       <a href="battles.html">ბრძოლები</a>
       <a href="construction.html">მშენებლობა</a>
     </nav>
-    <button class="nav-toggle" id="navToggle" aria-label="მენიუს გახსნა" aria-expanded="false"><span></span></button>
+    
   </div>
 </header>
 
-<main>
+<main id="main" tabindex="-1">
 
-  <section class="hero" style="min-height:56vh;">
-    <div class="hero-grid" style="grid-template-columns:1fr;">
+  <section class="hero">
+    <div class="hero-grid">
       <div>
         <div class="eyebrow">სახელმწიფოებრივი გარდაქმნა</div>
-        <h1 style="font-size:var(--step3);">სამეფო რეფორმები</h1>
+        <h1>სამეფო რეფორმები</h1>
         <p class="lede">ორი გადამწყვეტი ნაბიჯი, რომლებმაც დაქსაქსული სამეფო ცენტრალიზებულ, საბრძოლო-მზად სახელმწიფოდ აქცია.</p>
       </div>
     </div>
@@ -44,7 +44,7 @@
       <div class="deep-dive reveal">
         <div>
           <span class="tag">რეფორმა 01</span>
-          <h3>ბრძოლა ფეოდალურ დაქსაქსულობასთან</h3>
+          <h2>ბრძოლა ფეოდალურ დაქსაქსულობასთან</h2>
           <p>დავითის მეფობის დასაწყისში საქართველოს დიდგვაროვნები საკუთარ სამფლობელოებში ფაქტობრივად დამოუკიდებლად მოქმედებდნენ, ხშირად სამეფო ხელისუფლების საწინააღმდეგოდაც. ცენტრალური ხელისუფლების გარეშე ქვეყანა ვერ უმკლავდებოდა გარეშე საფრთხეს.</p>
           <p>დავითმა თანმიმდევრულად შეზღუდა ყველაზე ძლიერი საგვარეულოების გავლენა — მათ შორის ბაღვაშების საგვარეულო, რომლის მეთაურიც, ლიპარიტ ბაღვაში, დევნილ იქნა ქვეყნიდან. კონფისცირებული მიწები და შემოსავლები სამეფო ხაზინას შეემატა, ხოლო მათ ადგილას საჯარო სამსახურში დავითმა დანიშნა თანამდებობის პირები, რომელთა ერთგულებაც წარმომავლობაზე კი არა, პირად ერთგულებასა და ღვაწლზე იყო დამოკიდებული.</p>
           <ul>
@@ -56,7 +56,7 @@
         </div>
         <div class="frame frame-4x3 reveal">
           <div class="ph-label">
-            <img src="img/Castle_on_rocky_cliff_Georgia_202607142327.jpeg" alt="">
+            <img loading="lazy" decoding="async" class="historical" data-full="img/kldekari.webp" data-credit="Aleksey Muhranoff · travelgeorgia.ru · 2011 · CC BY-SA 3.0 · WebP" data-source="https://commons.wikimedia.org/wiki/File:Kldekari_(Photo_A._Muhranoff,_2011)-2.jpg" src="img/kldekari.webp" srcset="img/kldekari-sm.webp 540w, img/kldekari.webp 1100w" sizes="(max-width:820px) 90vw, 46vw" width="1100" height="812" alt="კლდეკარის ციხესიმაგრის ნაშთი">
           </div>
         </div>
       </div>
@@ -69,12 +69,12 @@
       <div class="deep-dive reveal">
         <div class="frame frame-4x3 reveal">
           <div class="ph-label">
-            <img src="img/Kipchak_cavalry_marching_in_valley_202607142333.jpeg" alt="">
+            <img loading="lazy" decoding="async" class="historical" data-full="img/riders.webp" data-credit="მხატვრული ინტერპრეტაცია" data-source="" src="img/riders.webp" srcset="img/riders-sm.webp 540w, img/riders.webp 1100w" sizes="(max-width:820px) 90vw, 46vw" width="1100" height="821" alt="ყივჩაღთა მხედრობა · მხატვრული ილუსტრაცია">
           </div>
         </div>
         <div>
           <span class="tag">რეფორმა 02</span>
-          <h3>სამხედრო რეფორმა და ყივჩაღთა ჩამოსახლება</h3>
+          <h2>სამხედრო რეფორმა და ყივჩაღთა ჩამოსახლება</h2>
           <p>ფეოდალური ლაშქარი, რომელიც სამეფოს დიდგვაროვნების ნებაზე იყო დამოკიდებული, არც სანდო იყო და არც საკმარისად ძლიერი მუდმივი საფრთხის — სელჩუკური თარეშების — მოსაგერიებლად. დავითს სჭირდებოდა ჯარი, რომელიც პირდაპირ მეფეს ემორჩილებოდა.</p>
           <p>ამ ამოცანის გადასაჭრელად დავითმა ჩრდილო კავკასიიდან საქართველოში ჩამოასახლა ყივჩაღთა დაახლოებით 40 000 ოჯახი — ყოველი ოჯახი ერთ აღჭურვილ მხედარს გამოყოფდა. ასე შეიქმნა მუდმივმოქმედი, მეფის უშუალო ბრძანებას დაქვემდებარებული საკუთარი არმია, რომელიც აღარ იყო დამოკიდებული ცალკეული ფეოდალების კეთილ ნებაზე.</p>
           <ul>
@@ -137,15 +137,15 @@
       </div>
       <div class="footer-col">
         <h5>წყაროები</h5>
-        <ul><li><a href="#">ისტორიული მასალები</a></li></ul>
+        <ul><li><a target="_blank" rel="noopener noreferrer" href="https://www.georgianencyclopedia.ge/index.php/en/form/3649">ისტორიული მასალები</a></li></ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 — შექმნილია <em>დავით ჭეიშვილის</em> მიერ</span>
+      <div>© 2026 · <a class="d7-mark" href="https://davitch7.pages.dev/" target="_blank" rel="noopener noreferrer" lang="en" aria-label="Website by David Tcheishvili" title="Website by David Tcheishvili"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 16 16" fill="currentColor"><path fill-rule="evenodd" d="M3 5H13V6H14V7H15V11H14V13H12V14H13V16H10V14H6V16H3V14H4V13H2V12H1V8H2V6H3Z M4 8V12H12V8Z"/><path fill="#d8b979" d="M5 0H12V2H11V3H10V4H9V6H7V4H8V3H9V2H5Z"/><path d="M5 9h2v2H5z"/><path class="d7-eye" d="M9 9h2v2H9z"/></svg>davitch7_</a></div>
       <span>საქართველოს ოქროს ხანა</span>
     </div>
   </div>
-</footer>
+<a class="license" href="https://creativecommons.org/licenses/by-sa/3.0/">კლდეკარი · Aleksey Muhranoff / travelgeorgia.ru · CC BY-SA 3.0 · WebP</a></footer>
 
 <script src="script.js"></script>
 </body>
